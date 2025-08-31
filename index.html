@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lyceum NDA Document</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+
+        h1 {
+            font-size: 24px;
+            font-weight: 700;
+            color: #002d72;
+            margin-bottom: 5px;
+        }
+
+        .university {
+            font-size: 18px;
+            color: #003366;
+            margin-bottom: 5px;
+        }
+
+        .college {
+            font-size: 16px;
+            color: #004080;
+            margin-bottom: 10px;
+        }
+
+        .document-title {
+            font-size: 22px;
+            font-weight: 600;
+            color: #000;
+            margin-bottom: 20px;
+        }
+
+        .nda-content {
+            margin-bottom: 30px;
+        }
+
+        .section {
+            margin-bottom: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .section:hover {
+            transform: translateY(-2px);
+        }
+
+        .section-number {
+            display: inline-block;
+            width: 30px;
+            height: 30px;
+            background-color: #002d72;
+            color: white;
+            text-align: center;
+            line-height: 30px;
+            border-radius: 50%;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+
+        .section-title {
+            font-weight: 600;
+            margin-left: 45px;
+            color: #002d72;
+        }
+
+        .section-content {
+            margin-left: 45px;
+            padding: 10px 0;
+        }
+
+        .signature-section {
+            border-top: 2px solid #e0e0e0;
+            padding-top: 20px;
+            margin-top: 30px;
+        }
+
+        .signature-line {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .signature-label {
+            width: 120px;
+            font-weight: 500;
+        }
+
+        .signature-field {
+            flex-grow: 1;
+            border-bottom: 1px solid #ccc;
+            padding: 5px 0;
+            min-height: 20px;
+        }
+
+        .image-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .nda-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+
+        /* Animation Classes */
+        .animate-hue {
+            animation: hueShift 2s ease forwards;
+        }
+
+        .animate-glow {
+            animation: glowEffect 2s ease infinite alternate;
+        }
+
+        @keyframes hueShift {
+            0% { filter: hue-rotate(0deg) saturate(100%); }
+            25% { filter: hue-rotate(90deg) saturate(150%); }
+            50% { filter: hue-rotate(180deg) saturate(200%); }
+            75% { filter: hue-rotate(270deg) saturate(150%); }
+            100% { filter: hue-rotate(360deg) saturate(100%); }
+        }
+
+        @keyframes glowEffect {
+            0% { box-shadow: 0 0 20px rgba(255,0,0,0.8); }
+            25% { box-shadow: 0 0 30px rgba(0,255,0,0.8); }
+            50% { box-shadow: 0 0 40px rgba(0,0,255,0.8); }
+            75% { box-shadow: 0 0 35px rgba(255,0,255,0.8); }
+            100% { box-shadow: 0 0 25px rgba(255,165,0,0.8); }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                margin: 10px;
+                padding: 15px;
+            }
+            
+            .section-number {
+                width: 25px;
+                height: 25px;
+                line-height: 25px;
+                font-size: 14px;
+            }
+            
+            .section-title {
+                margin-left: 35px;
+                font-size: 16px;
+            }
+            
+            .section-content {
+                margin-left: 35px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Lyceum of the Philippines University – Manila</h1>
+            <div class="university">College of Arts and Sciences</div>
+        </header>
+
+        <div class="document-title">NON-DISCLOSURE AGREEMENT (NDA)</div>
+
+        <div class="nda-content">
+            <p>This Non-Disclosure Agreement ("Agreement") is entered into on this ___ day of ________, 202_, by and between:</p>
+            
+            <p>[Researcher’s Name(s)] from [Affiliation]<br>(hereinafter referred to as "Researcher(s)"),</p>
+            
+            <p>and</p>
+            
+            <p>[Name of Transcriptionist/Statistician/Technical Personnel] from [Affiliation]<br>(hereinafter referred to as "Contractor"),<br>collectively referred to as the "Parties."</p>
+
+            <!-- Section 1 -->
+            <div class="section" data-text="Purpose section describing the research project and confidentiality obligations">
+                <span class="section-number">1</span>
+                <div class="section-title">Purpose</div>
+                <div class="section-content">
+                    The Researcher(s) is/are engaged in a research project titled "[Title of the Research Project]," which involves the collection, processing, and analysis of data. The Researcher(s) may disclose certain confidential and sensitive information to the Contractor in the course of the research. The Contractor agrees to maintain the confidentiality of such information in accordance with this Agreement.
+                </div>
+            </div>
+
+            <!-- Section 2 -->
+            <div class="section" data-text="Scope of Work section detailing contractor responsibilities">
+                <span class="section-number">2</span>
+                <div class="section-title">Scope of Work</div>
+                <div class="section-content">
+                    The Contractor agrees to perform the following services:<br><br>
+                    Transcriptionist: Transcribe recorded interviews, focus groups, or other audio/video data in line with the requirements set by the Researcher(s).<br><br>
+                    Statistician: Conduct statistical analyses of quantitative data as requested by the Researcher(s).<br><br>
+                    Instrument Validator: Review and validate the research instrument(s) as requested by the Researcher(s) and recommend revisions to ensure the instrument’s validity and reliability<br><br>
+                    Other (please specify): __________________________
+                </div>
+            </div>
+
+            <!-- Image Section -->
+            <div class="image-container section" data-text="Image representing research data security protocols">
+                <img src="https://picsum.photos/seed/research-data-security/800/400.jpg" alt="Research Data Security" class="nda-image">
+            </div>
+
+            <!-- Section 3 -->
+            <div class="section" data-text="Confidential Information definition outlining protected data types">
+                <span class="section-number">3</span>
+                <div class="section-title">Confidential Information</div>
+                <div class="section-content">
+                    "Confidential Information" refers to any and all data, findings, audio/video recordings, transcripts, statistical data, analysis results, documents, and other materials related to the research project, whether oral, written, or digital, disclosed to the Contractor by the Researcher(s). This information may include, but is not limited to:<br><br>
+                    Personal and identifiable information of research participants.<br><br>
+                    Audio/video recordings, transcripts, and field notes.<br><br>
+                    Quantitative data sets and statistical models.<br><br>
+                    Preliminary research results and interpretations.<br><br>
+                    Any unpublished research findings, methodologies, or proprietary information.
+                </div>
+            </div>
+
+            <!-- Section 4 -->
+            <div class="section" data-text="Obligations of the Contractor outlining confidentiality requirements">
+                <span class="section-number">4</span>
+                <div class="section-title">Obligations of the Contractor</div>
+                <div class="section-content">
+                    The Contractor agrees to:<br><br>
+                    Maintain the confidentiality of all Confidential Information.<br><br>
+                    Use Confidential Information solely for the purpose of completing the assigned work.<br><br>
+                    Not disclose any Confidential Information to third parties without prior written consent from the Researcher(s).<br><br>
+                    Ensure that any electronic or physical copies of Confidential Information are stored securely and disposed of properly upon project completion or at the Researcher(s)’ request.<br><br>
+                    Report any breach of confidentiality or unauthorized disclosure to the Researcher(s) immediately.
+                </div>
+            </div>
+
+            <!-- Section 5 -->
+            <div class="section" data-text="Non-Disclosure Period specifying agreement duration">
+                <span class="section-number">5</span>
+                <div class="section-title">Non-Disclosure Period</div>
+                <div class="section-content">
+                    This Agreement shall remain in effect during the Contractor’s involvement in the research project and continue thereafter for a period of [Insert number] year(s) following the conclusion of the project or the Contractor’s engagement, whichever is longer.
+                </div>
+            </div>
+
+            <!-- Section 6 -->
+            <div class="section" data-text="Return or Destruction of Confidential Information outlining data handling procedures">
+                <span class="section-number">6</span>
+                <div class="section-title">Return or Destruction of Confidential Information</div>
+                <div class="section-content">
+                    Upon completion of services or upon termination of this Agreement, the Contractor agrees to return or destroy all Confidential Information, including any copies or reproductions, as instructed by the Researcher(s).
+                </div>
+            </div>
+
+            <!-- Section 7 -->
+            <div class="section" data-text="Intellectual Property rights assignment clause">
+                <span class="section-number">7</span>
+                <div class="section-title">Intellectual Property</div>
+                <div class="section-content">
+                    All work, including transcriptions, analyses, and any other research-related outputs, shall remain the sole intellectual property of the Researcher(s). The Contractor has no claim to ownership or authorship over the research data or findings.
+                </div>
+            </div>
+
+            <!-- Section 8 -->
+            <div class="section" data-text="Breach of Agreement outlining legal remedies">
+                <span class="section-number">8</span>
+                <div class="section-title">Breach of Agreement</div>
+                <div class="section-content">
+                    In the event of a breach of this Agreement by the Contractor, the Researcher(s) shall be entitled to seek legal remedies, including, but not limited to, injunctive relief and damages.
+                </div>
+            </div>
+
+            <!-- Section 9 -->
+            <div class="section" data-text="Governing Law specifying jurisdiction">
+                <span class="section-number">9</span>
+                <div class="section-title">Governing Law</div>
+                <div class="section-content">
+                    This Agreement shall be governed by and construed in accordance with the laws of the Philippines.
+                </div>
+            </div>
+
+            <!-- Section 10 -->
+            <div class="section" data-text="Amendments clause requiring written modifications">
+                <span class="section-number">10</span>
+                <div class="section-title">Amendments</div>
+                <div class="section-content">
+                    This Agreement may only be amended or modified in writing and signed by both Parties.
+                </div>
+            </div>
+
+            <!-- Section 11 -->
+            <div class="section" data-text="Entire Agreement clause superseding previous agreements">
+                <span class="section-number">11</span>
+                <div class="section-title">Entire Agreement</div>
+                <div class="section-content">
+                    This Agreement constitutes the entire understanding between the Parties regarding the subject matter herein and supersedes any prior agreements or understandings, whether written or oral.
+                </div>
+            </div>
+
+            <p>IN WITNESS WHEREOF, the Parties have executed this Non-Disclosure Agreement as of the day and year first above written.</p>
+
+            <div class="signature-section">
+                <div class="signature-line">
+                    <div class="signature-label">Researcher:</div>
+                    <div class="signature-field">Name: ____________________________</div>
+                </div>
+                <div class="signature-line">
+                    <div class="signature-label">&nbsp;</div>
+                    <div class="signature-field">Signature: _________________________</div>
+                </div>
+                <div class="signature-line">
+                    <div class="signature-label">&nbsp;</div>
+                    <div class="signature-field">Date: _____________________________</div>
+                </div>
+                
+                <div class="signature-line">
+                    <div class="signature-label">Researcher:</div>
+                    <div class="signature-field">Name: ____________________________</div>
+                </div>
+                <div class="signature-line">
+                    <div class="signature-label">&nbsp;</div>
+                    <div class="signature-field">Signature: _________________________</div>
+                </div>
+                <div class="signature-line">
+                    <div class="signature-label">&nbsp;</div>
+                    <div class="signature-field">Date: _____________________________</div>
+                </div>
+                
+                <div class="signature-line">
+                    <div class="signature-label">Researcher:</div>
+                    <div class="signature-field">Name: ____________________________</div>
+                </div>
+                <div class="signature-line">
+                    <div class="signature-label">&nbsp;</div>
+                    <div class="signature-field">Signature: _________________________</div>
+                </div>
+                <div class="signature-line">
+                    <div class="signature-label">&nbsp;</div>
+                    <div class="signature-field">Date: _____________________________</div>
+                </div>
+                
+                <div class="signature-line">
+                    <div class="signature-label">Contractor:</div>
+                    <div class="signature-field">Name: ____________________________</div>
+                </div>
+                <div class="signature-line">
+                    <div class="signature-label">&nbsp;</div>
+                    <div class="signature-field">Signature: _________________________</div>
+                </div>
+                <div class="signature-line">
+                    <div class="signature-label">&nbsp;</div>
+                    <div class="signature-field">Date: _____________________________</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Initialize speech synthesis
+        const synth = window.speechSynthesis;
+
+        // Function to speak text
+        function speakText(text) {
+            if (synth && text.trim()) {
+                // Cancel any ongoing speech
+                synth.cancel();
+                
+                // Create utterance
+                const utterance = new SpeechSynthesisUtterance(text);
+                
+                // Configure voice settings
+                utterance.rate = 0.9;
+                utterance.pitch = 1.0;
+                utterance.volume = 1.0;
+                
+                // Speak the text
+                synth.speak(utterance);
+            }
+        }
+
+        // Add click event listeners to all sections
+        document.querySelectorAll('.section').forEach(section => {
+            section.addEventListener('click', function(e) {
+                e.stopPropagation(); // Prevent parent elements from triggering
+                
+                // Get the text content for speech
+                const textToSpeak = this.getAttribute('data-text') || 
+                                  this.querySelector('.section-content').textContent ||
+                                  this.textContent;
+                
+                // Apply animations
+                this.classList.add('animate-hue', 'animate-glow');
+                
+                // Remove animations after 2 seconds
+                setTimeout(() => {
+                    this.classList.remove('animate-hue', 'animate-glow');
+                }, 2000);
+                
+                // Speak the text
+                speakText(textToSpeak);
+            });
+        });
+
+        // Add click event listener to the image
+        document.querySelector('.nda-image').addEventListener('click', function(e) {
+            e.stopPropagation();
+            
+            // Apply animations
+            this.classList.add('animate-hue', 'animate-glow');
+            
+            // Remove animations after 2 seconds
+            setTimeout(() => {
+                this.classList.remove('animate-hue', 'animate-glow');
+            }, 2000);
+            
+            // Speak description
+            speakText("Research data security protocols showing encrypted storage systems");
+        });
+
+        // Optional: Add keyboard navigation for accessibility
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+                const focusedElement = document.activeElement;
+                if (focusedElement.classList.contains('section') || focusedElement.classList.contains('nda-image')) {
+                    focusedElement.click();
+                }
+            }
+        });
+    </script>
+</body>
+</html>
